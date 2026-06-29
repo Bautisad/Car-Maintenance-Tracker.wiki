@@ -27,7 +27,3 @@ The current version focuses on vehicle CRUD functionality.
 ## Future Scope
 
 Future development will expand the application to include maintenance records, reminders, authentication, and dashboard views.
-
-## UML
-
-<img width="1448" height="1086" alt="carmxUML" src="https://github.com/user-attachments/assets/4746bdd2-ac9f-4006-a96f-32f006f531fe" />
