@@ -1,4 +1,3 @@
-# User Stories
 
 This page describes the main user stories for the Car Maintenance Tracker application.
 
