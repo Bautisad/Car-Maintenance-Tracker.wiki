@@ -30,3 +30,7 @@ The first version focuses on vehicle management.
 - Authentication
 - User-specific vehicles
 - File uploads for receipts
+
+
+## UML
+<img width="1448" height="1086" alt="carmxUML" src="https://github.com/user-attachments/assets/c8b53a3a-506f-45f8-8a8f-b9aca191d3ed" />
