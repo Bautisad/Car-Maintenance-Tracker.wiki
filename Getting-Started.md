@@ -1,4 +1,3 @@
-# Getting Started
 
 This guide explains how to run the Car Maintenance Tracker project locally.
 
