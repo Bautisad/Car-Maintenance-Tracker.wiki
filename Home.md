@@ -1,21 +1,47 @@
-# Car Maintenance Tracker Wiki
+# Car Maintenance Tracker
 
-Welcome to the Car Maintenance Tracker project wiki.
+Car Maintenance Tracker is a full-stack web application designed to help users manage vehicle information and maintenance history in one place.
 
-This project is a full stack web application that helps users track their vehicles, maintenance records, service history, and upcoming maintenance needs.
-
-## Main Features
-
-- Add, view, update, and delete vehicles
-- Track maintenance records for each vehicle
-- Store vehicle information such as make, model, year, mileage, and VIN
-- View service history
-- Plan future maintenance tasks
+The application provides a web interface for adding, viewing, updating, and deleting vehicle records. Future versions will support maintenance logs, service reminders, user authentication, and receipt storage.
 
 ## Tech Stack
 
-- Frontend: React / Next-style frontend
-- Backend: Spring Boot
-- Database: SQL database using Spring Data JPA
-- Build Tools: Maven for backend, npm for frontend
-- Version Control: Git and GitHub
+| Layer | Technology |
+|---|---|
+| Frontend | React |
+| Backend | Spring Boot |
+| Database | SQL database |
+| ORM | Spring Data JPA |
+| Build Tools | Maven, npm |
+| Version Control | Git and GitHub |
+
+## Current Features
+
+- Create vehicle records
+- View saved vehicles
+- Update vehicle information
+- Delete vehicle records
+- Connect frontend pages to backend API endpoints
+
+## Planned Features
+
+- Maintenance record tracking
+- Service history page
+- Dashboard summary
+- Upcoming maintenance reminders
+- User authentication
+- Receipt upload support
+
+## Documentation
+
+- [[Project Overview]]
+- [[Getting Started]]
+- [[Frontend Setup]]
+- [[Backend Setup]]
+- [[Database Design]]
+- [[API Reference]]
+- [[UML Diagram]]
+- [[User Stories]]
+- [[Development Workflow]]
+- [[Testing Plan]]
+- [[Roadmap]]
